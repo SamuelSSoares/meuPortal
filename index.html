@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Educacional SENAI | Login</title>
+  <link rel="stylesheet" href="./index.css">
+</head>
+
+<body>
+  <!-- Imagens de Fundo: Metade 50% esquerda e 50% direita -->
+  <div class="fundo fundo-esquerda"></div>
+  <div class="fundo fundo-direita"></div>
+
+
+  <!-- ================================= CONTROLE DO POP UP ================================== -->
+  <input type="checkbox" id="popup-fechado" class="popup-controle">
+
+
+  <!-- construção do popup -->
+  <div class="popup">
+    <div class="popup-caixa">
+      <label for="popup-fechado" class="popup-fechar">&times;</label>
+      <h2>Conheça o portal</h2>
+      <p>Assista ao vídeo antes de fazer o login.</p>
+
+      <!-- player -->
+      <video controls autoplay muted>
+
+
+        <!-- formato de fallback -->
+        <source src="./videos/video-senaiplay.mp4" type="video/mp4">
+
+      </video>
+    </div>
+  </div>
+
+
+
+
+  <!-- Conteúdo central -->
+  <main class="login">
+    <h1>BEM-VINDO AO</h1>
+    <img src="./imgs/logo-portal-senai-2.jpg" alt="Portal Educacional SESI SENAI" class="logo">
+    <h2>FAÇA SEU LOGIN E CONHEÇA AS NOVIDADES</h2>
+
+    <form> <!-- action="", ação de um evento no formulário (API, JS...) -->
+      <input type="text" placeholder="___.___.___-__"> <!--add atributo Form e HTML semântica -->
+      <input type="password" placeholder="• • • • • • • • •">
+      <button type="submit">Entrar</button>
+    </form>
+
+
+    <p class="links">
+      Não tenho acesso. <a href="#">O que fazer?</a>
+    </p>
+    <a href="#">Esqueci minha senha</a>
+
+
+
+
+  </main>
+</body>
+
+</html>
