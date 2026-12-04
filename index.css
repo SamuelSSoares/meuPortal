@@ -187,9 +187,10 @@ p{
     margin-bottom: 16px;
 }
 
-.popup-caixa video{
+.popup-caixa iframe{
     width: 100%;
-
+    border: 0
+    heigth: 330px
 }
 
 .popup-fechar{
