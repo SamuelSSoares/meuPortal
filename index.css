@@ -195,6 +195,7 @@ p{
 
 .popup-fechar{
     position: absolute;
+    right: 100;
     top: 6px;
     right: 14px;
     font-size: 30px;
